@@ -3,15 +3,15 @@
     "type": "github-release",
     "owner": "storytold",
     "repo": "wordcraft",
-    "version": "0.21.0",
-    "tag": "v0.21.0",
-    "archive": "wordcraft-0.21.0-linux-x86_64.tar.gz",
-    "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.tar.gz",
-    "hash": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec="
+    "version": "0.22.0",
+    "tag": "v0.22.0",
+    "archive": "wordcraft-0.22.0-linux-x86_64.tar.gz",
+    "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-linux-x86_64.tar.gz",
+    "hash": "sha256-ROYZwQk5rzjclLEKUJLz1CeJmx2vrWEZpbgq6oANYpM="
   },
   "package": {
     "repo": "wordcraft",
-    "version": "0.21.0"
+    "version": "0.22.0"
   },
   "binary": {
     "name": "wordcraft"
