@@ -1,0 +1,2 @@
+name = "nixpkg-wordcraft"
+include = ["/workspace/common/main"]
